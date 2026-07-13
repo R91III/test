@@ -4,6 +4,7 @@ void main() {
   paymethode.Pay(20.5);
   paymethode = new JwallyMethod();
   paymethode.Pay(30.0);
+  print("Payment completed successfully.");
 }
 
 abstract class PaymentMethode {
